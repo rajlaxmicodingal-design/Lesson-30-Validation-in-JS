@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <p>Enter a number and click ok:</p>
+        <input type="number" id="numInput" min="100" max="300" required>
+        <button onclick="checkNumber()">OK</button>
+        <p>If the number is between 100 and 300, it's valid.</p>
+        <p id="result"></p>
+        <script>
+            function checkNumber() {
+                var num = document.getElementById("numInput").value;
+                var result = document.getElementById("result");
+                if (num >= 100 && num <= 300) {
+                    result.innerHTML = "Valid number!";
+                } else {
+                    result.innerHTML = "Invalid number. Please enter a number between 100 and 300.";
+                }
+            }
+            </script>
+    </body>
+</html>
